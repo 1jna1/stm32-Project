@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "stm32f10x.h": "c",
+        "limits": "c",
+        "memory": "c",
+        "atomic": "c",
+        "compare": "c",
+        "cstddef": "c",
+        "type_traits": "c",
+        "xmemory": "c",
+        "xstring": "c",
+        "xutility": "c"
+    }
+}
